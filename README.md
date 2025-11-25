@@ -25,6 +25,7 @@ Ouput:
 
 ### Pertanyaan dan Tugas
 
+Soal:
 Implementasikan konsep modularisasi pada kode program praktikum 8 tentang database,
 sehingga setiap halamannya memiliki template tampilan yang sama. Dan terapkan
 penggunaan Routing agar project menjadi lebih modular.
